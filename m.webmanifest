@@ -1,1 +1,1 @@
-{"name":"App","short_name":"App","start_url":"./","scope":"./","display":"standalone","background_color":"#000","theme_color":"#000","icons":[{"src":"i192.png","sizes":"192x192","type":"image/png"},{"src":"i512.png","sizes":"512x512","type":"image/png"}]}
+{"name":"Pocket LCD","short_name":"Pocket LCD","start_url":"./","scope":"./","display":"standalone","background_color":"#000","theme_color":"#000","icons":[{"src":"i192.png","sizes":"192x192","type":"image/png"},{"src":"i512.png","sizes":"512x512","type":"image/png"}]}
